@@ -11,7 +11,7 @@
 07. Assets
 08. References
 
-//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+<hr/>
 
 ### 01. Game Title
 This game is a strategy game that inspired by original Battle Ships game. This game inherites and features same functionality as its original game but provide more usability and user friendly environment.
