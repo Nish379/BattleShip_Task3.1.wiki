@@ -23,7 +23,11 @@ Nishantha Kumara   7038186
 The game is played on a two dimension square shaped grid by two players. Players need to hide their ships secretly before game start and need to reveal opponent's ships in order to score through out the game.
 
 ### 04. Game Screens and Flow
+![Grid](http://i.imgur.com/GRRMF.png)
 
+![Hidding ships](http://www.gotoandplay.it/_games/_battleship/battleship.jpg)
+
+![Guessing](http://www.zoitek.com/wp-content/uploads/2011/11/battleship.jpg)
 
 ### 05. User interface
 User interface will be design to minimize the complexity and improve the usability. 
