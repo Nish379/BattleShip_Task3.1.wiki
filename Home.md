@@ -7,19 +7,19 @@
 03. Overview of the GamePlay
 04. Game Screens and Flow
 05. User interface
-06. GamePlay
+06. Game Play
 07. Assets
 08. References
 
 <hr/>
 
 ### 01. Game Title
-This game is a strategy game that inspired by original Battle Ships game. This game inherites and features same functionality as its original game but provide more usability and user friendly environment.
+This game is a strategy game that inspired by original Battle Ships game. The initial game title of this game is "<b>BATTLESHiPS PRO</b>" This game inherits and features same functionality as its original game but provide more usability and user friendly environment.
 
 ### 02. Team
 Nishantha Kumara   7038186
 
-### 03. Overview of the GamePlay
+### 03. Overview of the Game Play
 The game is played on a two dimension square shaped grid by two players. Players need to hide their ships secretly before game start and need to reveal opponent's ships in order to score through out the game.
 
 ### 04. Game Screens and Flow
@@ -32,10 +32,10 @@ The game is played on a two dimension square shaped grid by two players. Players
 ### 05. User interface
 User interface will be design to minimize the complexity and improve the usability. 
 
-### 06. GamePlay
-The game is played on a two dimension grid by two players. The grid is typicaly square shape (20 x 20 pixel), blue colour one. Players must secretly arranges thier ships on the grid before the game is started. However ships can not overlap each other. 
+### 06. Game Play
+The game is played on a two dimension grid by two players. The grid is typically square shape (20 x 20 pixel), blue colour one. Players must secretly arranges their ships on the grid before the game is started. However ships can not overlap each other. 
 
-When players start to play, they need to guess other players secretly hidden ships and position them. They scores for the revealing apponent ships according to the kinbd and size of the ship. Each time each player will be receive only one chance to guess.
+When players start to play, they need to guess other players secretly hidden ships and position them. They scores for the revealing opponent ships according to the kind and size of the ship. Each time each player will be receive only one chance to guess.
 
 ### 07. Assets
 This game uses variety of assets that includes images, animations and audio files. The most default file format for each kind of document is listed bellow;
