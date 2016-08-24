@@ -45,3 +45,4 @@ This game uses variety of assets that includes images, animations and audio file
 * Audio     -  .mp3 (Metroid Prime 3) format
 
 ### 08. References
+* Anon, 2016. BattleShip Game | ZoiTek | Web, iPhone, Android Application Development. [online] Zoitek.com. Available at: <http://www.zoitek.com/categories/battleship-game/> [Accessed 24 Aug. 2016].
