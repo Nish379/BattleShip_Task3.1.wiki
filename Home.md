@@ -36,8 +36,8 @@ When players start to play, they need to guess other players secretly hidden shi
 ### 07. Assets
 This game uses variety of assets that includes images, animations and audio files. The most default file format for each kind of document is listed bellow;
 
-Images    -  .png (Portable Network Graphics) format
-Animation -  .apng (Animated Portable Network Graphics) format
-Audio     -  .mp3 (Metroid Prime 3) format
+* Images    -  .png (Portable Network Graphics) format
+* Animation -  .apng (Animated Portable Network Graphics) format
+* Audio     -  .mp3 (Metroid Prime 3) format
 
 ### 08. References
